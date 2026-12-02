@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#4b101b"><title>Keerthana & Omkar | Wedding Invitation</title>
+<style>
+:root{--maroon:#4b101b;--deep:#26080f;--gold:#d8b56d;--cream:#fff7e8;--ink:#4a2830}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f7ead5;color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+.hero{min-height:100svh;display:grid;place-items:center;padding:28px 16px;text-align:center;color:var(--cream);background:radial-gradient(ellipse at center,#74242dbd,var(--deep)),repeating-linear-gradient(45deg,#4b101b 0 12px,#561622 12px 24px);position:relative;overflow:hidden}
+.frame{width:min(760px,100%);border:1px solid var(--gold);outline:1px solid #d8b56d55;outline-offset:8px;padding:clamp(28px,7vw,68px) 22px}
+.om{font-size:44px;color:var(--gold)}.eyebrow{letter-spacing:.22em;text-transform:uppercase;font:12px Arial;color:#f0d99f}
+h1{font-size:clamp(44px,9vw,82px);line-height:1.05;font-weight:normal;color:#f6dfaa;margin:22px 0 12px}.amp{color:white;font-style:italic;font-size:.72em}
+.hero p{line-height:1.7;font-size:17px}.btn{display:inline-block;border:1px solid var(--gold);padding:12px 22px;margin-top:18px;color:var(--cream);text-decoration:none;letter-spacing:.08em;font:12px Arial;text-transform:uppercase;background:transparent}
+section{padding:68px 18px}.paper{max-width:850px;margin:auto;text-align:center;background:var(--cream);border:1px solid #d9bd85;padding:clamp(26px,6vw,58px);box-shadow:0 12px 35px #4b101b12}
+.paper:before{content:"✧  ❁  ✧";display:block;color:#ad8035;letter-spacing:.45em;margin-bottom:18px}h2{color:var(--maroon);font-size:clamp(28px,5vw,42px);font-weight:normal;margin:8px 0 18px}
+.gold{color:#9b702d}.names{font-size:clamp(32px,7vw,56px);color:var(--maroon);margin:18px 0}.divider{color:#b58b49;letter-spacing:.5em;margin:24px 0}
+.details{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:28px}.detail{border:1px solid #e1cda7;padding:20px 14px}
+.detail b{display:block;color:var(--maroon);margin-bottom:9px;letter-spacing:.08em;font:12px Arial;text-transform:uppercase}.detail p{line-height:1.6;margin:0}
+.countdown{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:24px 0 4px}.time{min-width:76px;padding:13px 10px;background:#f4e7ce;border:1px solid #dfc795}
+.time strong{display:block;font-size:26px;color:var(--maroon)}.time span{font:10px Arial;text-transform:uppercase;letter-spacing:.1em}
+.map{color:#6b351e;border-color:#ad8035}footer{text-align:center;background:var(--deep);color:#f2dba8;padding:28px 16px;font-size:14px}.small{font:12px Arial;color:#8b6a4b;line-height:1.6}
+@media(max-width:480px){section{padding:42px 12px}.frame{padding:38px 16px}}
+</style></head><body>
+<header class="hero"><div class="frame"><div class="om">ॐ</div><div class="eyebrow">With the blessings of our families</div>
+<p>We joyfully invite you to celebrate the wedding of</p><h1>Keerthana<br><span class="amp">&</span><br>Omkar</h1>
+<div class="divider">✦ ❖ ✦</div><p>Sunday, 20 December 2026</p><a class="btn" href="#invitation">Open Invitation</a></div></header>
+<main id="invitation"><section><div class="paper"><div class="gold">॥ ಶುಭಮಸ್ತು ॥</div><h2>Wedding Invitation</h2>
+<p>With the blessings of the Almighty and our elders,</p><p>we request the pleasure of your company as</p>
+<div class="names">Keerthana <span class="gold">&</span> Omkar</div><p>begin their beautiful journey together.</p><div class="divider">❧ ✧ ❧</div>
+<h2>20 · 12 · 2026</h2><p>Sunday</p><div class="countdown" id="countdown">
+<div class="time"><strong id="days">--</strong><span>Days</span></div><div class="time"><strong id="hours">--</strong><span>Hours</span></div>
+<div class="time"><strong id="minutes">--</strong><span>Minutes</span></div><div class="time"><strong id="seconds">--</strong><span>Seconds</span></div></div>
+<div class="details"><div class="detail"><b>Wedding Venue</b><p>SHREE VEERABHADRESHWARA<br>KALYANA MANTAPA</p></div>
+<div class="detail"><b>Location</b><p>Anantapura Rd, Chellagurki,<br>Karnataka 583111</p></div>
+<div class="detail"><b>Muhurtham</b><p>[Add muhurtham time]</p></div>
+<div class="detail"><b>Reception</b><p>[Add reception date and time, if applicable]</p></div></div>
+<p style="margin-top:30px">Your presence and blessings will make our celebration more special.</p>
+<p class="gold">With love, the families of Keerthana & Omkar</p>
+<a class="btn map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=SHREE+VEERABHADRESHWARA+KALYANA+MANTAPA+Anantapura+Rd+Chellagurki+Karnataka+583111">Get Directions</a>
+<p class="small" style="margin-top:24px">Please update the placeholder details before publishing.</p></div></section></main>
+<footer>With joy in our hearts · Keerthana & Omkar · 2026</footer>
+<script>
+const target=new Date('2026-12-20T00:00:00+05:30').getTime();
+function tick(){let d=target-Date.now();if(d<=0){document.getElementById('countdown').innerHTML='<p>Today is the wedding day! Let’s celebrate!</p>';return}
+const v={days:Math.floor(d/86400000),hours:Math.floor(d/3600000)%24,minutes:Math.floor(d/60000)%60,seconds:Math.floor(d/1000)%60};
+Object.entries(v).forEach(([k,n])=>document.getElementById(k).textContent=n)}
+tick();setInterval(tick,1000);
+</script></body></html>
